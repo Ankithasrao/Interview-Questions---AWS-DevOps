@@ -193,3 +193,25 @@
 16.  How do you maintain the lifecycle of an S3 bucket?
 17.  In Airflow, if a job fails, how do you debug it?
 18. If you're facing performance issues on a server, how do you troubleshoot?
+
+𝗔𝗪𝗦 𝗗𝗲𝘃𝗢𝗽𝘀 𝗜𝗻𝘁𝗲𝗿𝘃𝗶𝗲𝘄 𝗦𝗲𝗿𝗶𝗲𝘀 – 𝗦𝗲𝘁 𝟯𝟵
+
+1. What are Network ACLs and Security Groups, and how do they differ?
+2. Explain EC2 instances and handling multiple VPCs.
+3. How do you configure AWS RDS, and what factors do you consider (size, requirements, etc.)?
+4. How much data is stored in your RDS MySQL?
+5. How many masters and slaves are in RDS?
+6. How do you configure a Grafana dashboard?
+7. What kind of CI/CD pipelines are you familiar with?
+8. Explain Declarative vs. Scripting pipelines.
+9. In Kubernetes, if a pod is in a pending state, how do you troubleshoot?
+10. If Docker containers are consuming too much disk space, how do you fix it?
+11. In Linux, how do you attach and detach a filesystem?
+12. How do you print the last 15 lines of a file in Linux?
+13. How do you enable passwordless authentication between two servers?
+14. You need to automate infrastructure deployment and management. What AWS services should you use?
+15. Your team needs to deploy a new version of an application without downtime. How would you do this?
+16. A company needs to monitor thousands of EC2 instances, track performance, and generate alerts. What AWS services should they use?
+17. How do you ensure security compliance across all AWS accounts in an organization?
+18. A company wants to automate patch management for EC2 instances. How would you do it?
+19. Do you have any questions for me ?
